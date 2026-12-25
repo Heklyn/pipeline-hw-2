@@ -1,0 +1,11 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Maven build output
+target/
+
+# Application data
+data/
+.m2/
